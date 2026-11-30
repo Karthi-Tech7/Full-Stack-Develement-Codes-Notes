@@ -609,9 +609,77 @@ var a =['arry','value','name','age'];
 // console.log(st.some((b)=>{return b.mark>70}));
 
 //map -to using all arithmetic oper
-var a=[1,2,3,4,5];
-console.log(a.map((add)=>{return add*2}));
-//map-object level
-var st = [{id:1,name:'karthi',last:'keyan'},{id:2,name:'arun',last:'kumar'},{id:3,name:'jai',last:'bala'}];
-console.log(st.map((name)=>{return name.name+" "+name.last}));
+// var a=[1,2,3,4,5];
+// console.log(a.map((add)=>{return add*2}));
+// //map-object level
+// var st = [{id:1,name:'karthi',last:'keyan'},{id:2,name:'arun',last:'kumar'},{id:3,name:'jai',last:'bala'}];
+// console.log(st.map((name)=>{return name.name+" "+name.last}));
+
+//string methos 
+// var a='Javascript';
+// var b='1,22,3,4,4,5';
+// var c="     java    ";
+// var d="    script   "
+// //lenght
+// console.log(a.length);
+// //charAt()
+// console.log(a.charAt(0));
+// //toLower;
+// console.log(a.toLowerCase());
+// //touppercasse
+// console.log(a.toUpperCase());
+// //concat
+// console.log(c.concat(d));
+// //startwithh
+// console.log(a.startsWith('Ja'));
+// //endsWith
+// console.log(a.endsWith('pt'));
+// //indexOf
+// console.log(a.indexOf('a'));
+// //lastIndexOf
+// console.log(a.lastIndexOf('a'));
+// //replace
+// console.log(a.replace('a','@'));
+// //replaceAll
+// console.log(a.replaceAll('a','$'));
+// //slice
+// console.log(a.slice(0,3));
+// //split
+// console.log(a.split('a'));
+// //includes
+// console.log(a.includes('java'));
+// //repeat
+// console.log(a.repeat(3));
+// //trim
+// console.log(d.trim());
+// //trimStart
+// console.log(c.trimStart());
+// // trimEnd
+// console.log(d.trimEnd());
+// //single line
+// console.log(c.trim().concat(d.trim()));
+
+//math methods
+//math.min
+console.log(Math.min(20,10,20));
+//math.max
+console.log(Math.max(30,70,50));
+//math.random
+console.log(Math.random()*10);
+//floor
+console.log(Math.floor(1.8));
+//round
+console.log(Math.round(5.6));
+//pow
+console.log(Math.pow(3,2));
+//ceil
+console.log(Math.ceil(5.6));
+//trunc
+console.log(Math.trunc(5.6));
+//sqrt
+console.log(Math.sqrt(200));
+//abs
+console.log(Math.abs(-700));
+console.log(Math.abs(700));
+
 
