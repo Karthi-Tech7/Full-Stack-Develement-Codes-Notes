@@ -661,25 +661,144 @@ var a =['arry','value','name','age'];
 
 //math methods
 //math.min
-console.log(Math.min(20,10,20));
-//math.max
-console.log(Math.max(30,70,50));
-//math.random
-console.log(Math.random()*10);
-//floor
-console.log(Math.floor(1.8));
-//round
-console.log(Math.round(5.6));
-//pow
-console.log(Math.pow(3,2));
-//ceil
-console.log(Math.ceil(5.6));
-//trunc
-console.log(Math.trunc(5.6));
-//sqrt
-console.log(Math.sqrt(200));
-//abs
-console.log(Math.abs(-700));
-console.log(Math.abs(700));
+// console.log(Math.min(20,10,20));
+// //math.max
+// console.log(Math.max(30,70,50));
+// //math.random
+// console.log(Math.random()*10);
+// //floor
+// console.log(Math.floor(1.8));
+// //round
+// console.log(Math.round(5.6));
+// //pow
+// console.log(Math.pow(3,2));
+// //ceil
+// console.log(Math.ceil(5.6));
+// //trunc
+// console.log(Math.trunc(5.6));
+// //sqrt
+// console.log(Math.sqrt(200));
+// //abs
+// console.log(Math.abs(-700));
+// console.log(Math.abs(700));
 
+//functions declaration
+// user(6,10);
+// function user(a,b) {
+//     console.log("hello world:"+(a+b));
+// }
+// user(5,10);
+
+// console.log(name(4,5));
+// function name(a,b) {
+//     return a+b;
+// }
+// console.log(name(7,8));
+
+// var a = 10;
+// var b = 20;
+// function value(n1,n2) {
+//     console.log(n1*n2);
+// }
+// value(a,b);
+
+// var green =function age(params) {
+//     console.log("hello world");
+// }
+// console.log(green);
+
+//function expression
+// let expression = function () {
+//     console.log("function expression");
+// }
+// expression();
+
+//self invoking function
+// (function mu(a,b) {
+//     console.log(a*b);
+// })(7,3);
+
+//argument function
+// function abc(a,b) {
+//     console.log(a+b);   
+// }
+// abc(1,2,3,4,5)
+
+// function efg() {
+//     let sum=0;
+//     // console.log(arguments);
+//     for (const element of arguments) {
+//         sum+=element;
+//     }
+//     console.log(sum);
+// }
+// efg(1,2,3,4,5)
+
+//rest operation function
+// function data(...value) {
+//     console.log(value);
+// }
+// data(1,2,3,4,5,6,7,8,9,10);
+
+// function point(name,...mark) {
+//     console.log(name);
+//     console.log(mark);
+// }
+// point('arun',10,20,30,40,50);
+
+// function name(params) {
+//     var total=0;
+//     for (const element of arguments) {
+//         total+=element;
+//     }
+//     console.log(total);
+// }
+// name(10,20,30,40,50); 
+
+//default parameters function
+// function user(name,age) {
+//     console.log(name);
+//     console.log(age);
+// }
+// user('arun',20);
+
+// function user(name,age=21) {
+//     console.log(name);
+//     console.log(age);
+// }
+// user('arun');
+
+//json object
+// var json={
+//     name:'arun',
+//     age:20,
+//     loction:'chennai',
+//     address:{
+//         dis:'chennai',
+//         pin:600100,
+//         location:'velachery'
+//     },
+//     course:['html','css','javascript','java']
+    
+// }
+// console.log(json);
+// var convert=JSON.stringify(json);//convert json to string
+// console.log(convert);
+// var cov=JSON.parse(convert);//convert string to json
+// console.log(cov);
+// console.log(cov.name);
+
+//json of array
+var arr=[
+    {id:1,name:'arun',age:20},
+    {id:2,name:'karthi',age:21},
+    {id:3,name:'jai',age:22}
+]
+console.log(arr);
+console.log(arr[0].age);
+var convert=JSON.stringify(arr);
+console.log(convert);
+var convert1=JSON.parse(convert);
+console.log(convert1);
+console.log(convert1[0]);
 
