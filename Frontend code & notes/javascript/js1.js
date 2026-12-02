@@ -789,16 +789,71 @@ var a =['arry','value','name','age'];
 // console.log(cov.name);
 
 //json of array
-var arr=[
-    {id:1,name:'arun',age:20},
-    {id:2,name:'karthi',age:21},
-    {id:3,name:'jai',age:22}
-]
-console.log(arr);
-console.log(arr[0].age);
-var convert=JSON.stringify(arr);
-console.log(convert);
-var convert1=JSON.parse(convert);
-console.log(convert1);
-console.log(convert1[0]);
+// var arr=[
+//     {id:1,name:'arun',age:20},
+//     {id:2,name:'karthi',age:21},
+//     {id:3,name:'jai',age:22}
+// ]
+// console.log(arr);
+// console.log(arr[0].age);
+// var convert=JSON.stringify(arr);
+// console.log(convert);
+// var convert1=JSON.parse(convert);
+// console.log(convert1);
+// console.log(convert1[0]);
 
+// destructuring assignment
+//array
+// var arr=[1,2,3,4];
+// var [n11,n22,n33,n44]=arr;
+// console.log(n11);
+// console.log(n22);
+// console.log(n33);
+// console.log(n44);
+
+// //object
+// var obj={
+//     name:'arun',
+//     age:20,
+//     location:'chennai'
+// }
+// var{name:lastname,age,location}=obj;
+// console.log(lastname);
+// console.log(age=60);
+// console.log(location);
+
+// //callback function
+// function call(name,callback){
+//     console.log("hello"+name+"wellcome");
+//     callback();
+// }
+// function back(){
+//     console.log("callback function");
+// }
+// call('arun',back)
+
+//synchronous funnction
+// console.log("synchronous function");
+// function na(params) {
+//     for (let i = 0; i < 1000000000; i++) {}
+//     console.log("hello world");
+// }
+// na()
+// console.log("hi ,hello");
+
+//asynchronous function
+// console.log("asynchronous function");
+// setTimeout(()=>{
+//     console.log("hello world");
+// },2000);
+// console.log("point want to take ");
+
+//setIneterval
+let id=setInterval(() =>{
+    console.log("running...");
+    
+},2000);
+
+setTimeout(()=>{
+    clearInterval(id)
+},5000);
