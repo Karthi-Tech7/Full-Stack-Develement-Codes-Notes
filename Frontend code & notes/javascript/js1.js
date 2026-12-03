@@ -849,11 +849,124 @@ var a =['arry','value','name','age'];
 // console.log("point want to take ");
 
 //setIneterval
-let id=setInterval(() =>{
-    console.log("running...");
+// let id=setInterval(() =>{
+//     console.log("running...");
     
-},2000);
+// },2000);
 
-setTimeout(()=>{
-    clearInterval(id)
-},5000);
+// setTimeout(()=>{
+//     clearInterval(id)
+// },5000);
+
+//promise
+// var promise = new Promise((resolve,reject)=>{
+//     var value = true;
+//     if(value){
+//         resolve();
+//     }
+//     else{
+//         reject();
+//     }
+// })
+// promise
+// .then(()=>{console.log("accepted");
+// })
+// .catch(()=>{console.log("rejected");})
+
+//function promise
+// function fpvalue(params) {
+//     return new Promise((resolve,reject)=>{
+//         var send =false;
+//         if(send){
+//             resolve();
+//         }
+//         else{
+//             reject();
+//         }
+//     })
+// }
+// fpvalue()
+// .then(()=>{console.log("accepted");
+// })
+// .catch(()=>{console.log("rejected");
+// })
+
+//STATIC METHODS
+// var A = new Promise((resolve,reject)=>{
+//     var value = true;
+//     if(value){
+//         setTimeout(resolve,1000,"success");
+//     }
+//     else{
+//         reject("failed");
+//     }
+// })
+
+
+// var B = new Promise((resolve,reject)=>{
+//     var value = true;
+//     if(value){
+//         setTimeout(resolve,2000,"success");
+//     }
+//     else{
+//         reject("failed");
+//     }
+// })
+
+// var C = new Promise((resolve,reject)=>{
+//     var value = true;
+//     if(value){
+//         setTimeout(resolve,3000,"success");
+//     }
+//     else{
+//         reject("failed");
+//     }
+// })
+// // Promise.all([A,B,C])
+// // Promise.allSettled([A,B,C])
+// // Promise.any([A,B,C])
+// Promise.race([A,B,C])
+// .then((msg)=>{console.log(msg);
+// })
+// .catch((msg)=>{console.log(msg);})
+
+//Async
+// var A = new Promise((resolve,reject)=>{
+//     var value = true;
+//     if(value){
+//         setTimeout(resolve,1000,"second");
+//     }
+//     else{
+//         reject("failed");
+//     }
+// })
+
+// async function name(params) {
+//     console.log("first run");
+//     console.log(await A);
+//     console.log("third");
+    
+// }
+// name()
+
+// async-try and catch
+async function value(params) {
+    try{
+        var val= new Promise((resolve,reject)=>{
+            var op = false;
+            if(op){
+                resolve("first run scucce")
+            }
+            else{
+                reject("frist run failed")
+            }                
+        })
+        console.log(await val);
+        
+    }
+    catch(err){
+        console.log(err);
+        
+    }
+}
+value()
