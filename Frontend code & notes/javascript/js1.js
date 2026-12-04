@@ -950,23 +950,155 @@ var a =['arry','value','name','age'];
 // name()
 
 // async-try and catch
-async function value(params) {
-    try{
-        var val= new Promise((resolve,reject)=>{
-            var op = false;
-            if(op){
-                resolve("first run scucce")
-            }
-            else{
-                reject("frist run failed")
-            }                
-        })
-        console.log(await val);
+// async function value(params) {
+//     try{
+//         var val= new Promise((resolve,reject)=>{
+//             var op = false;
+//             if(op){
+//                 resolve("first run scucce")
+//             }
+//             else{
+//                 reject("frist run failed")
+//             }                
+//         })
+//         console.log(await val);
         
-    }
-    catch(err){
-        console.log(err);
+//     }
+//     catch(err){
+//         console.log(err);
         
+//     }
+// }
+// value()
+
+// class
+// class Animal{
+//     a=10;
+//     dog(){
+//         console.log("dog eat");
+//     }
+//     cat(){
+//         console.log("cat eat");
+//     }
+// }
+// var a=new Animal();
+// a.dog();
+// a.cat();
+// console.log("value:"+a.a);
+
+// //Constructor
+// class Con{
+//     constructor(value){
+//         console.log("constructor class insert only one times");
+//     }
+// }
+// var c = new Con();
+
+//OPPS
+//inheritance
+//single
+// class Sin{
+//     nameParent(){
+//         console.log("Parent super case single inherit");
+//     }
+// }
+// class Child extends Sin{
+//     nameChild(){
+//         console.log("This child class to create child object to call parent object");
+//     }
+// }
+// var s = new Child();
+// s.nameParent();
+// s.nameChild();
+
+//multi-level
+// class MultGrand{
+//     nameGrandParent(){
+//         console.log("this is parent class to create tree level structure 1.first grandparent");
+//     }
+// }
+// class MultParent extends MultGrand{
+//     nameParent(){
+//         console.log("2.second grandparents data access to parents class");
+        
+//     }
+// }
+// class MultChild extends MultParent{
+//     nameChild(){
+//         console.log("3.third parents data access to child class");
+//     }
+// }
+// var m = new MultChild();
+// m.nameGrandParent();
+// m.nameParent();
+// m.nameChild();
+
+//hirerachical
+// class HireParent{
+//     nameParent(){
+//         console.log("parents have 100ruppes to splite two give he child ");
+//     }
+// }
+// class HireAChild extends HireParent{
+//     nameAchild(){
+//         console.log("child A get money:50");
+        
+//     }
+// }
+// var a = new HireAChild();
+// a.nameAchild();
+// a.nameParent();
+
+// class HireBChild extends HireParent{
+//     nameBChild(){
+//         console.log("child B get money:50");
+        
+//     }
+// }
+
+// var b = new HireBChild();
+// b.nameBChild();
+// b.nameParent();
+
+//Polymorphism
+// class Poly{
+//     namePoly(){
+//         console.log("This parent class 6 called in another super. keyword acces another class ");
+//     }
+// }
+// class Child extends Poly{
+//     namePoly(){
+//         console.log("same method name different class");
+//         super.namePoly();
+//     }
+// }
+// var p = new Child();
+// p.namePoly();
+
+//abstraction
+// class Abst{
+//     #Ab(){
+//         console.log("abstr hinding the data using # keyword method private method");
+//     }
+//     abstPriv(){
+//         console.log("normal class");
+//         this.#Ab();
+//     }
+// }
+// var a = new Abst();
+// a.abstPriv();
+
+//encapsulation
+class Bank{
+    #balance=0;
+    setBalance(amount){
+        this.#balance+=amount;
     }
+    getBalance(){
+        return this.#balance;
+    }
+
 }
-value()
+var e = new Bank();
+e.setBalance(7000);
+console.log(e.getBalance());
