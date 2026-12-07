@@ -530,7 +530,7 @@
 
 //extracting the value in array
 //slice
-var a =['arry','value','name','age'];
+// var a =['arry','value','name','age'];
 // console.log(a.slice(1,4));
 
 // //forEach()
@@ -1089,16 +1089,92 @@ var a =['arry','value','name','age'];
 // a.abstPriv();
 
 //encapsulation
-class Bank{
-    #balance=0;
-    setBalance(amount){
-        this.#balance+=amount;
-    }
-    getBalance(){
-        return this.#balance;
-    }
+// class Bank{
+//     #balance=0;
+//     setBalance(amount){
+//         this.#balance+=amount;
+//     }
+//     getBalance(){
+//         return this.#balance;
+//     }
 
-}
-var e = new Bank();
-e.setBalance(7000);
-console.log(e.getBalance());
+// }
+// var e = new Bank();
+// e.setBalance(7000);
+// console.log(e.getBalance());
+
+//type of errors
+//1.syntax error 
+// console.log("hello wrold ;
+
+// 2.referenceError not defined error
+// console.log(a);
+
+//3.type error
+// var a = 10;
+// console.log(a.toUpperCase());
+
+//4.range error
+// var a = [1,2,3,4];
+// a.length=-1;
+// console.log(a);
+
+//5.uri error
+// var a = "hello world";
+// var encoded=encodeURI(a);
+// console.log(encoded);
+
+// var decode=decodeURI(encoded);
+// console.log(decode);
+
+// var b = "%"
+// console.log(decodeURI(b));
+
+//error handling
+//try,catch
+// try{
+//     console.log(a);
+// }catch(err){
+//     console.log("a value for not decleared");    
+// }
+
+//finally
+// try{
+//     console.log(a);
+    
+// }finally{
+//     console.log("id eorro occured or not finally block still run");
+// }
+
+//connect there handling
+// try{
+//     console.log(a);
+// }catch(err){
+//     console.log("a value not decleared");
+// }finally{
+//     console.log("id eorro occured or not finally block still run");
+    
+// }
+
+//custom error
+// var age = 15;
+// if(age<18){
+//     throw "your not eligible"
+// }
+// else{
+//     console.log("your eligible");
+    
+// }
+
+// try{
+//     if(5<18){
+//         throw new Error("underage")
+//     }else{
+//         console.log("valid age");
+        
+//     }
+// }catch(err){
+//     console.log(err.message);
+    
+// }
+
