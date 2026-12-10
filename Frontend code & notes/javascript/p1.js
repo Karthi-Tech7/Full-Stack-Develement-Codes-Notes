@@ -118,15 +118,83 @@
 // })
 
 
-var c = document.getElementById("container");
-console.log(c);
+// var c = document.getElementById("container");
+// console.log(c);
 
-var ce = document.createElement("p");
-console.log(ce);
+// var ce = document.createElement("p");
+// console.log(ce);
 
-ce.id="myid";
-ce.innerText="this create add with js ";
-console.log(ce);
+// ce.id="myid";
+// ce.innerText="this create add with js ";
+// console.log(ce);
 
-c.appendChild(ce);
-c.removeChild(ce);
+// c.appendChild(ce);
+// c.removeChild(ce);
+
+// var a=document.getElementById("container");
+// console.log(a);
+
+// var all = a.children;
+// console.log(all);
+
+// let fec = a.firstElementChild;
+// console.log(fec);
+// console.log(a.lastElementChild);
+
+//access parent
+// var pa=document.getElementById("para")
+// console.log(pa.parentElement);
+
+// var next=pa.nextElementSibling;
+// console.log(next);
+
+// var pre=pa.previousElementSibling;
+// console.log(pre);
+
+// pa.style.color="voilet";
+
+
+// var fc = a.firstChild;
+// console.log(fc);
+
+// var fe=a.firstElementChild;
+// console.log(fe);
+
+//BOM
+//window
+// console.log(window);//gobale level
+
+// //window method
+// window.alert("hello world");
+
+//confirm()
+// console.log(window.confirm("ok with this t&c"));
+
+// //prompt
+// console.log(window.prompt("why enter this page"));
+
+
+// //settimeout()
+// window.setTimeout(()=>{
+//     console.log("print after 7 sec");
+    
+// },7000)
+
+// //setintervial()
+// window.setInterval(()=>{
+//     console.log("count 2 sec once");
+    
+// },2000)
+
+//windows properties
+//document
+// window.document.getElementById("js").innerHTML="hello world";
+
+// //location
+// function goto(params) {
+//     console.log(window.location.href);
+    
+// }
+
+//naviagtor
+console.log(window.navigator.userAgent);
