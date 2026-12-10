@@ -49,9 +49,84 @@
 // h3.classList.remove("font");
 // console.log(h3);
 
-function CT(){
-    document.getElementById("js").innerHTML="Hello world";
-}
-function DD(){
-    document.getElementById("demo").innerHTML=Date();
-}
+// function CT(){
+//     document.getElementById("js").innerHTML="Hello world";
+// }
+// function DD(){
+//     document.getElementById("demo").innerHTML=Date();
+// }
+
+// function changeText(params) {
+//     document.getElementById("js").innerHTML="hello world";
+// }
+
+// function displayDate(params) {
+//     document.getElementById("show").innerHTML=Date();
+// }
+
+// function changeColor(params) {
+//     document.getElementById("color").style.backgroundColor="pink";
+// }
+
+// function charCount(params) {
+//     var c = document.getElementById("char").value
+//     var c1 = c.length;
+//     document.getElementById("count").innerHTML="character Count:"+c1;
+// }
+
+// function mouseOver(params) {
+//     document.getElementById("js").style.color="red";
+// }
+
+// function mouseOut(params) {
+//     document.getElementById("js").style.color="yellow";
+// }
+
+// document.getElementById("click").addEventListener('click',function (params) {
+//     alert("click ok");
+// })
+
+// let input=document.getElementById("name");
+// let value1=document.getElementById("dis");
+// input.addEventListener("input",function (params) {
+//     value1.innerText=input.value;
+// })
+
+// let text = document.getElementById("text");
+// text.addEventListener("change",function (params) {
+//     text.value=text.value.toUpperCase();
+// })
+
+
+// let our = document.getElementById("js");
+// our.addEventListener("mouseover",function (params) {
+//     our.style.fontStyle="italic";
+// })
+
+// let over = document.getElementById("js");
+// over.addEventListener("mouseout",function (params) {
+//     over.style.fontStyle="normal";
+// })
+
+
+// document.getElementById("click").addEventListener("click",function (s) {
+//     s.stopPropagation();
+//     console.log("button clicked");
+// })
+// document.getElementById("container").addEventListener("click",function (params) {
+//     console.log("conatiner clicked");
+// })
+
+
+var c = document.getElementById("container");
+console.log(c);
+
+var ce = document.createElement("p");
+console.log(ce);
+
+ce.id="myid";
+ce.innerText="this create add with js ";
+console.log(ce);
+
+c.appendChild(ce);
+c.removeChild(ce);
