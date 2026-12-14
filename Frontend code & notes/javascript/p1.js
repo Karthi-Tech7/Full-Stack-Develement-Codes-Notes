@@ -197,4 +197,20 @@
 // }
 
 //naviagtor
-console.log(window.navigator.userAgent);
+// console.log(window.navigator.userAgent);
+
+
+//iframe
+function iframeFun(params) {
+    console.log(window.frames);
+    console.log(window.frames.length);
+
+    var va1 = window.frames[0];
+
+    var va2 = window.frames["iframetwo"];
+
+    let value =va1.document.getElementById("one").innerText;
+    console.log(value);
+    
+    va2.document.getElementById("two").innerText="The i frame second value changed";
+}
